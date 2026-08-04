@@ -1,0 +1,5 @@
+pandas
+flask
+spacy
+flask_cors
+pyodbc
